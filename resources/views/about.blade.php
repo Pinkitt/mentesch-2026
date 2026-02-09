@@ -1,6 +1,7 @@
 <x-layout>
     <x-slot:heading>Rólunk</x-slot:heading>
     
+    <x-slot>
     <table>
         <tr>
             <th></th>
@@ -15,4 +16,5 @@
             <th>Programfejlesztő (frontend)</th>
         </tr>
     </table>
+    </x-slot>
 </x-layout>
