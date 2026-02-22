@@ -1,4 +1,5 @@
 <x-layout>
+    <x-slot:title>Kezdőlap</x-slot:title>
     <x-slot:heading> Üdvözlünk a Mentesch weboldalán!</x-slot:heading>
     <x-slot>
         <h2 class="text-center">Ez az oldal azért jött létre hogy allergiás embereket segíthessünk a mindennapjaik megkönnyebítésében.</h2>

@@ -1,4 +1,5 @@
 <x-layout>
+    <x-slot:title>Étteremkereső</x-slot:title>
     <x-slot:heading>Étteremkereső</x-slot:heading>
     <x-slot>
         <search>

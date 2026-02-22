@@ -7,7 +7,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Amarna:ital,wght@0,100..700;1,100..700&family=Nothing+You+Could+Do&display=swap" rel="stylesheet">
-  <title>Kezdőlap</title>
+  <title>{{$title}}</title>
 </head>
 
 <body class="flex flex-col min-h-screen text-white bg-gradient-to-t from-green-500 to-cyan-500">
@@ -15,7 +15,7 @@
     <div class="mx-auto max-w-7xl px-2 sm:px-6 lg:px-8">
       <div class="relative flex h-16 items-center justify-between">
         <div class="flex items-center">
-          <img src="logo_ver_2.png" alt="Mentesch logo" class="h-20 w-auto" />
+          <img src="/logo_ver_2.png" alt="Mentesch logo" class="h-20 w-auto" />
           <div class="hidden sm:ml-6 sm:block">
             <div class="flex space-x-4 ml-4">
               <a href="/" aria-current="page" class="rounded-md px-3 py-2 text-sm font-medium text-white transition hover:bg-white/10">Kezdőlap</a>
@@ -30,24 +30,23 @@
       </div>
     </div>
   </nav>
-  <div class="mx-auto max-w-7xl bg-neutral-950 text-gray-200 shadow-xl">
-  <header class="relative bg-white shadow-sm">
-    <div class="relative w-full h-[60vh] flex items-center justify-center px-4 sm:px-6 lg:px-8">
-      <h1 class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 text-white text-7xl font-bold drop-shadow-lg text-center">
-        {{$heading}}
-      </h1>
-    </div>
-  </header>
+  <div class="mx-auto max-w-7xl bg-neutral-950 text-gray-200 shadow-xl flex-grow flex flex-col w-full">
+    
+    <header class="relative bg-white shadow-sm">
+      <div class="relative w-full h-[60vh] flex items-center justify-center px-4 sm:px-6 lg:px-8">
+        <h1 class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 text-white text-7xl font-bold drop-shadow-lg text-center">
+          {{$heading}}
+        </h1>
+      </div>
+    </header>
 
-  
+    <main class="flex-grow">
+      <div class="mx-auto max-w-7xl px-4 py-6 sm:px-6 lg:px-8 text-gray-300">
+          <h2 class="text-center">{{$slot}}</h2>
+          </div>
+    </main>
 
-
-  <main class="flex-grow">
-    <div class="mx-auto max-w-7xl px-4 py-6 sm:px-6 lg:px-8 text-gray-300">
-        {{ $slot }}
-    </div>
-  </main>
-</div>
+  </div>
 
   
   <footer class="bg-[#40694f] text-gray-300 px-8 py-6">

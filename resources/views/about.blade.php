@@ -1,4 +1,5 @@
 <x-layout>
+    <x-slot:title>Rólunk</x-slot:title>
     <x-slot:heading>Rólunk</x-slot:heading>
     
     <x-slot>
